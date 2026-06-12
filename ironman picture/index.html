@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iron_man</title>
+</head>
+<body>
+    <style>
+        #image{
+            height: 10cm;
+            width: 15cm;
+        }
+    </style>
+    <div>
+        <img src="ironman.jpeg" alt="ironman" id="image">
+        <button  class="iron" onclick="Default()">ironman</button>
+        <button class="dooms" onclick="change()">doomsday</button>
+
+    </div>
+    
+</body>
+<script>
+    function Default(){
+        document.getElementById("image").src="ironman.jpeg";
+
+    }
+    function change(){
+        document.getElementById("image").src="doomsday.jpeg";
+
+    }
+</script>
+</html>

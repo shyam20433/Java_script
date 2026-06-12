@@ -1,0 +1,44 @@
+body{
+    align-items:center ;
+
+}
+.label{
+    color: rgb(215, 141, 31);
+    display: inline-flex;
+    text-align: center;
+    font-family: Verdana;
+    font-size: large;
+    align-items: center;
+    padding-left: 5px;
+    background-color:transparent;
+    
+}
+
+.submit{
+    border-radius: 5px;
+    padding: 5px;
+    display: flex;
+    position: relative;
+    left: 20px;
+    top: 50px;
+    text-align: center;
+    font-family: cursive;
+    color: blue;
+    background-color: rgb(219, 170, 170);
+}
+
+#display_sub{
+    display: flex;
+    position: relative;
+    top: 50px;
+    font-family: cursive;
+    color: burlywood;
+}
+
+#display_card{
+    display: flex;
+    position: relative;
+    top: 50px;
+    font-family:Tahoma;
+    color: cadetblue;
+}

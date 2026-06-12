@@ -1,0 +1,25 @@
+ 
+# VS Code workspace settings
+.vscode/
+
+# OS files (Windows)
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+
+# Node modules (if you have JavaScript/Node.js projects)
+node_modules/
+
+# Environment files
+.env
+.env.local
+
+# Day folders - if you want to ignore them (remove # to enable)
+# day 1/
+# day 2/
+# day 3/
+# day 4 trail/
+ngp websmart/
